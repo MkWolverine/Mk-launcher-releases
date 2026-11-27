@@ -1,24 +1,30 @@
 {
-  "versionCode": 43,
+  "versionCode": 44,
   "versionName": "MK Launcher v2.0",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-2.0-43.apk",
-  "sha256": "69bd975523bbbd34a12784d8d5924110de6a1b7066940a5d9557561f2bfcb7ad",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-2.0-44.apk",
+  "sha256": "615663d8d92cac559a39f8043565a50e88c8183384a65def0d704f60e43b3617",
   "releaseNotes": {
     "en": [
-      "Tailscale on and off from the quick access panel",
-      "The on-screen keyboard comes up for PIN boxes",
-      "The VPN warning without the extra blue word",
-      "Weather button: a bigger umbrella on its own when rain is coming",
-      "Quick access opens on Bluetooth; Down goes through the right column, then the left",
-      "System updates from TCL or Google are checked and anything they undid is put back, shown in About"
+      "Game mode in the quick panel: starts the PC game setup through Home Assistant (set the token in Settings > Remote > Home Assistant)",
+      "Hold Home while playing: turn game mode off, or turn the PC off",
+      "Apps you leave close by themselves and free memory; choose the ones that stay open in Settings > Protection > Auto close",
+      "Free memory shown in About",
+      "Power saving starts after 10 minutes and turns the TV off 10 minutes later; started by hand it stays on",
+      "Every power-off setting together on the power saving page",
+      "Any key cancels the power-off warning and closes the welcome card",
+      "The welcome card shows the first time the TV comes on",
+      "The launcher settings close by themselves after 16 seconds without a key"
     ],
     "ar": [
-      "تشغيل وإيقاف Tailscale من الوصول السريع",
-      "كيبورد التلفزيون بيطلع بخانات البين",
-      "تنبيه الـ VPN بلا الكلمة الزرقا الزيادة",
-      "زر الطقس: شمسية أكبر لحالها لما في مطر",
-      "الوصول السريع بيفتح عالبلوتوث، والنزول بيمشي بالعمود اليمين وبعدين اليسار",
-      "تحديثات النظام من TCL أو غوغل بتنفحص وبيتصلّح يلي غيّروه، وبيطلع بقسم حول"
+      "وضع الألعاب بالوصول السريع: بيشغّل الكمبيوتر للألعاب عبر Home Assistant (حط التوكن من الإعدادات > الريموت > Home Assistant)",
+      "كبسة مطوّلة عالهوم وقت اللعب: طفّي وضع الألعاب أو طفّي الكمبيوتر",
+      "التطبيق اللي بتطلع منه بيتسكّر لحاله وبيفضّي الذاكرة، واختار يلي بيضلوا مفتوحين من الإعدادات > الحماية > التسكير التلقائي",
+      "الذاكرة الفاضية بتبيّن بقسم حول",
+      "توفير الطاقة بيشتغل بعد 10 دقايق وبيطفي التلفزيون بعد 10 كمان، وإذا شغّلته بإيدك بيضل",
+      "كل إعدادات الإطفاء صارت بصفحة توفير الطاقة",
+      "أي زر بيلغي تحذير الإطفاء وبيسكّر بطاقة الترحيب",
+      "بطاقة الترحيب بتطلع من أول تشغيلة",
+      "إعدادات اللانشر بتسكر لحالها بعد 16 ثانية بلا ولا كبسة"
     ]
   }
 }
