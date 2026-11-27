@@ -1,30 +1,16 @@
 {
-  "versionCode": 44,
+  "versionCode": 45,
   "versionName": "MK Launcher v2.0",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-2.0-44.apk",
-  "sha256": "615663d8d92cac559a39f8043565a50e88c8183384a65def0d704f60e43b3617",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-2.0-45.apk",
+  "sha256": "f7f647756ea70b4e41f304b83d510a1c53f7aed486f7873784e6336f51528f11",
   "releaseNotes": {
     "en": [
-      "Game mode in the quick panel: starts the PC game setup through Home Assistant (set the token in Settings > Remote > Home Assistant)",
-      "Hold Home while playing: turn game mode off, or turn the PC off",
-      "Apps you leave close by themselves and free memory; choose the ones that stay open in Settings > Protection > Auto close",
-      "Free memory shown in About",
-      "Power saving starts after 10 minutes and turns the TV off 10 minutes later; started by hand it stays on",
-      "Every power-off setting together on the power saving page",
-      "Any key cancels the power-off warning and closes the welcome card",
-      "The welcome card shows the first time the TV comes on",
-      "The launcher settings close by themselves after 16 seconds without a key"
+      "New Memory page in Settings > Protection and system: free memory, the open apps (close any of them), and Free up memory to close every app in the background",
+      "Memory is no longer shown in About"
     ],
     "ar": [
-      "وضع الألعاب بالوصول السريع: بيشغّل الكمبيوتر للألعاب عبر Home Assistant (حط التوكن من الإعدادات > الريموت > Home Assistant)",
-      "كبسة مطوّلة عالهوم وقت اللعب: طفّي وضع الألعاب أو طفّي الكمبيوتر",
-      "التطبيق اللي بتطلع منه بيتسكّر لحاله وبيفضّي الذاكرة، واختار يلي بيضلوا مفتوحين من الإعدادات > الحماية > التسكير التلقائي",
-      "الذاكرة الفاضية بتبيّن بقسم حول",
-      "توفير الطاقة بيشتغل بعد 10 دقايق وبيطفي التلفزيون بعد 10 كمان، وإذا شغّلته بإيدك بيضل",
-      "كل إعدادات الإطفاء صارت بصفحة توفير الطاقة",
-      "أي زر بيلغي تحذير الإطفاء وبيسكّر بطاقة الترحيب",
-      "بطاقة الترحيب بتطلع من أول تشغيلة",
-      "إعدادات اللانشر بتسكر لحالها بعد 16 ثانية بلا ولا كبسة"
+      "صفحة جديدة «الذاكرة» بالإعدادات > الحماية والنظام: اديش فاضي، والتطبيقات المفتوحة (سكّر أي واحد منها)، و«تفريغ الذاكرة» بيسكّر كل التطبيقات بالخلفية",
+      "الذاكرة ما عادت بقسم حول"
     ]
   }
 }
