@@ -1,16 +1,18 @@
 {
-  "versionCode": 45,
+  "versionCode": 46,
   "versionName": "MK Launcher v2.0",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-2.0-45.apk",
-  "sha256": "f7f647756ea70b4e41f304b83d510a1c53f7aed486f7873784e6336f51528f11",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-2.0-46.apk",
+  "sha256": "e61b6ea011f2c5a11b6d1d235fa3e34e6ea307735a4109539164c5b0626b8b44",
   "releaseNotes": {
     "en": [
-      "New Memory page in Settings > Protection and system: free memory, the open apps (close any of them), and Free up memory to close every app in the background",
-      "Memory is no longer shown in About"
+      "Dhikr no longer shows over Stremio, Moonfin and Jellyfin (a list in Settings > Dhikr and verse: Not shown over these)",
+      "Leaving an app now frees its memory completely, like Free up memory",
+      "New font: Noto Kufi Arabic for the interface"
     ],
     "ar": [
-      "صفحة جديدة «الذاكرة» بالإعدادات > الحماية والنظام: اديش فاضي، والتطبيقات المفتوحة (سكّر أي واحد منها)، و«تفريغ الذاكرة» بيسكّر كل التطبيقات بالخلفية",
-      "الذاكرة ما عادت بقسم حول"
+      "الأذكار ما بتطلع فوق Stremio وMoonfin وJellyfin (قائمة بالإعدادات > الذكر والآية: ما بتظهر فوق هدول)",
+      "لما تطلع من تطبيق، ذاكرته بتتحرر كلها متل «تفريغ الذاكرة»",
+      "خط جديد: Noto Kufi Arabic للواجهة"
     ]
   }
 }
