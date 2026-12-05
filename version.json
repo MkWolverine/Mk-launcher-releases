@@ -1,16 +1,16 @@
 {
-  "versionCode": 47,
+  "versionCode": 48,
   "versionName": "MK Launcher v2.0",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-2.0-47.apk",
-  "sha256": "2f4d900e6ac300e503aa7f5cb793e6f076c1a89c5dcb3bbc5df843415a40d1f3",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-2.0-48.apk",
+  "sha256": "325d3b7198587811edf6d1a4c2663209e8eb2389f2c335d67ac023593b845124",
   "releaseNotes": {
     "en": [
-      "New look: true black cards, tabs and panels (Settings > Appearance > Glass style: True black, the default; the other styles stay in the list)",
-      "Larger text in Settings and the quick panel"
+      "Unified design: the settings are now a full-screen sheet with larger text, one set of corners (16 for rows, 24 for cards), one focus size (1.08 on app tiles)",
+      "Larger quick panel and card text; the cards and pop-ups share the same black look"
     ],
     "ar": [
-      "شكل جديد: بطاقات وتبويبات ولوحات بالأسود الحقيقي (الإعدادات > المظهر > نمط الزجاج: أسود حقيقي، وهو الافتراضي؛ باقي الأنماط بتضل بالقائمة)",
-      "خط أكبر بالإعدادات واللوحة السريعة"
+      "تصميم موحّد: الإعدادات صارت صفحة كاملة بخط أكبر، وزوايا موحّدة (16 للصفوف و24 للبطاقات)، وتكبير فوكس واحد (1.08) لبلاطات التطبيقات",
+      "اللوحة السريعة وخطوط البطاقات أكبر، والبطاقات والقوائم المنبثقة بنفس الشكل الأسود"
     ]
   }
 }
