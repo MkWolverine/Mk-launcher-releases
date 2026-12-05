@@ -1,16 +1,20 @@
 {
-  "versionCode": 48,
+  "versionCode": 49,
   "versionName": "MK Launcher v2.0",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-2.0-48.apk",
-  "sha256": "325d3b7198587811edf6d1a4c2663209e8eb2389f2c335d67ac023593b845124",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-2.0-49.apk",
+  "sha256": "1e8e7b93b1c85339f6f56c385454fd8e2cdc938a5e9b8df6f60315a358065c29",
   "releaseNotes": {
     "en": [
-      "Unified design: the settings are now a full-screen sheet with larger text, one set of corners (16 for rows, 24 for cards), one focus size (1.08 on app tiles)",
-      "Larger quick panel and card text; the cards and pop-ups share the same black look"
+      "Quick panel is now a strip along the bottom with round buttons (customising still opens the card)",
+      "Prayer times are a strip at the top right with the buttons under it",
+      "Weather pill fixed: the temperature and the rain icon sit on one line",
+      "Sizes back to the design: smaller corners (12 and 8) and text in proportion"
     ],
     "ar": [
-      "تصميم موحّد: الإعدادات صارت صفحة كاملة بخط أكبر، وزوايا موحّدة (16 للصفوف و24 للبطاقات)، وتكبير فوكس واحد (1.08) لبلاطات التطبيقات",
-      "اللوحة السريعة وخطوط البطاقات أكبر، والبطاقات والقوائم المنبثقة بنفس الشكل الأسود"
+      "الوصول السريع صار شريط سفلي بأزرار دائرية (التخصيص بيفتح البطاقة متل قبل)",
+      "أوقات الصلاة شريط أعلى اليمين والأزرار تحته",
+      "حبة الطقس انصلحت: الحرارة وأيقونة المطر على سطر واحد",
+      "رجعت الأحجام حسب التصميم: زوايا أصغر (12 و8) وخطوط متناسبة"
     ]
   }
 }
