@@ -1,20 +1,16 @@
 {
-  "versionCode": 49,
+  "versionCode": 50,
   "versionName": "MK Launcher v2.0",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-2.0-49.apk",
-  "sha256": "1e8e7b93b1c85339f6f56c385454fd8e2cdc938a5e9b8df6f60315a358065c29",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-2.0-50.apk",
+  "sha256": "3128cfe2229cb8f4323173fa566a584d76554f4c7aeed87577f3d3c3fcb36ca4",
   "releaseNotes": {
     "en": [
-      "Quick panel is now a strip along the bottom with round buttons (customising still opens the card)",
-      "Prayer times are a strip at the top right with the buttons under it",
-      "Weather pill fixed: the temperature and the rain icon sit on one line",
-      "Sizes back to the design: smaller corners (12 and 8) and text in proportion"
+      "Quick panel: smaller, all buttons on one line, the focus is visible on every button",
+      "The capsule and the prayer strip are back in their place at the top right"
     ],
     "ar": [
-      "الوصول السريع صار شريط سفلي بأزرار دائرية (التخصيص بيفتح البطاقة متل قبل)",
-      "أوقات الصلاة شريط أعلى اليمين والأزرار تحته",
-      "حبة الطقس انصلحت: الحرارة وأيقونة المطر على سطر واحد",
-      "رجعت الأحجام حسب التصميم: زوايا أصغر (12 و8) وخطوط متناسبة"
+      "الوصول السريع: أصغر وكل الأزرار بسطر واحد، والفوكس ظاهر على كل زر",
+      "الكبسولة وشريط الصلاة رجعوا لمكانهم أعلى اليمين"
     ]
   }
 }
