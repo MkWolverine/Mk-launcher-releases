@@ -1,18 +1,16 @@
 {
-  "versionCode": 46,
+  "versionCode": 47,
   "versionName": "MK Launcher v2.0",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-2.0-46.apk",
-  "sha256": "e61b6ea011f2c5a11b6d1d235fa3e34e6ea307735a4109539164c5b0626b8b44",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-2.0-47.apk",
+  "sha256": "2f4d900e6ac300e503aa7f5cb793e6f076c1a89c5dcb3bbc5df843415a40d1f3",
   "releaseNotes": {
     "en": [
-      "Dhikr no longer shows over Stremio, Moonfin and Jellyfin (a list in Settings > Dhikr and verse: Not shown over these)",
-      "Leaving an app now frees its memory completely, like Free up memory",
-      "New font: Noto Kufi Arabic for the interface"
+      "New look: true black cards, tabs and panels (Settings > Appearance > Glass style: True black, the default; the other styles stay in the list)",
+      "Larger text in Settings and the quick panel"
     ],
     "ar": [
-      "الأذكار ما بتطلع فوق Stremio وMoonfin وJellyfin (قائمة بالإعدادات > الذكر والآية: ما بتظهر فوق هدول)",
-      "لما تطلع من تطبيق، ذاكرته بتتحرر كلها متل «تفريغ الذاكرة»",
-      "خط جديد: Noto Kufi Arabic للواجهة"
+      "شكل جديد: بطاقات وتبويبات ولوحات بالأسود الحقيقي (الإعدادات > المظهر > نمط الزجاج: أسود حقيقي، وهو الافتراضي؛ باقي الأنماط بتضل بالقائمة)",
+      "خط أكبر بالإعدادات واللوحة السريعة"
     ]
   }
 }
