@@ -1,16 +1,16 @@
 {
-  "versionCode": 50,
+  "versionCode": 51,
   "versionName": "MK Launcher v2.0",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-2.0-50.apk",
-  "sha256": "3128cfe2229cb8f4323173fa566a584d76554f4c7aeed87577f3d3c3fcb36ca4",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-2.0-51.apk",
+  "sha256": "550fcf1463c429f0dcb56b4d10a5384d91c9d86f792f6cf903308d3fb8b19ba9",
   "releaseNotes": {
     "en": [
-      "Quick panel: smaller, all buttons on one line, the focus is visible on every button",
-      "The capsule and the prayer strip are back in their place at the top right"
+      "New unified design: colors, corners, focus ring and motion across the home, settings, quick panel, weather and prayer banners",
+      "Dark base color and refreshed light-mode colors; all options and features are unchanged"
     ],
     "ar": [
-      "الوصول السريع: أصغر وكل الأزرار بسطر واحد، والفوكس ظاهر على كل زر",
-      "الكبسولة وشريط الصلاة رجعوا لمكانهم أعلى اليمين"
+      "تصميم موحّد جديد: الألوان والزوايا وحلقة الفوكس والحركة بالهوم والإعدادات والوصول السريع والطقس وبانرات الصلاة",
+      "خلفية داكنة جديدة وألوان الوضع الفاتح محدّثة؛ كل الخيارات والميزات متل ما هي"
     ]
   }
 }
