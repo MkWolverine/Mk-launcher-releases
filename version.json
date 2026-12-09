@@ -1,16 +1,16 @@
 {
-  "versionCode": 52,
-  "versionName": "MK Launcher v2.0",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-2.0-52.apk",
-  "sha256": "3484cd1c4bdd130ce298c9ed9b718a10b7b7301ab8cece2662a826db0a024ddb",
+  "versionCode": 53,
+  "versionName": "MK Launcher v3.0.1",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.0.1-53.apk",
+  "sha256": "99e14d589ea1192f86ed097d7ea56df6e8fcb106af09c8f38e47b08de1fdfa7c",
   "releaseNotes": {
     "en": [
-      "New home layout: centred 102dp tile row with coverflow, orbital app menu, quick access as a top panel, dual weather card and unified notice cards",
-      "New settings: clock 12/24h, Hijri date, adhan banner toggle, HDMI-CEC, settings PIN lock, remote speed, shortcut button target, order by usage, show/hide apps bar, volume quick tile"
+      "Refined design across every screen: top bar, prayer tray, weather, quick access, dock, PIN, app menu, settings, notices, welcome and shutdown cards",
+      "New Icon Morph switch (x becomes a check), Noto Kufi everywhere, light-mode backdrops fixed, past prayers dimmed"
     ],
     "ar": [
-      "هوم جديد: صف بلاطات 102dp مركّز مع coverflow، قائمة تطبيق مدارية، وصول سريع كلوحة علوية، طقس مزدوج وبطاقات إشعار موحّدة",
-      "إعدادات جديدة: الساعة 12/24، التاريخ الهجري، تنبيه الأذان على الشاشة، HDMI-CEC، قفل الإعدادات برمز، حساسية الريموت، زر الاختصار، الترتيب حسب الاستعمال، إظهار/إخفاء شريط التطبيقات، بلاطة الصوت"
+      "تصميم أدق بكل الشاشات: الشريط العلوي، شريط الصلاة، الطقس، الوصول السريع، الدوك، PIN، القائمة المدارية، الإعدادات، الإشعارات، الترحيب والإطفاء",
+      "مفتاح جديد بحركة × إلى ✓، خط Noto Kufi بكل مكان، خلفيات الوضع الفاتح انصلحت، والصلوات الفائتة بلا خلفية"
     ]
   }
 }
