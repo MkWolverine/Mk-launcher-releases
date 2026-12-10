@@ -1,22 +1,20 @@
 {
-  "versionCode": 58,
-  "versionName": "V3.1.1",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.1.1-58.apk",
-  "sha256": "ffe92aba9efcac8e76d397ad07c5fc7b6d9fa8185e0af1baeddca4dc9b417f67",
+  "versionCode": 59,
+  "versionName": "V3.1.2",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.1.2-59.apk",
+  "sha256": "819032ea819bc76c9b22d55a73db840d773c2a0a43f5d88a6b13686b43a683dd",
   "releaseNotes": {
     "en": [
-      "Edit menus (top bar and quick access) are icon-only (move, plus, trash) at half size; plus matches the move icon",
-      "Sound icon in the top bar is solid and high-contrast when muted (dark and light)",
-      "Prayer strip and any dropdown from the top bar close by themselves after 15 s without a key",
-      "Notice card aligns with the top bar's top, keeps a small gap, wraps long text and sizes to its lines; no empty line under a dhikr",
-      "Long press on the gear or an icon no longer triggers the item that opens under it"
+      "Settings window: fonts one step larger, taller section tabs, and the rows column ends on the same bottom line as the sections column",
+      "Sound icon in the top bar has the same size as the other icons and the normal ink colour (no blue); solid when muted",
+      "Edit/add/move/delete drop-down menus (top bar and quick access) are 25% larger",
+      "Opening any drop-down (prayer strip, weather cards, network, sounds, icon menu, quick access) closes the others"
     ],
     "ar": [
-      "قوائم التعديل (الشريط العلوي والوصول السريع) رموز فقط (نقل، +، سلة) بنص الحجم؛ رمز + بنفس حجم وسماكة النقل",
-      "أيقونة الصوت بالشريط معبّاة ومتباينة لما يكون الكتم شغّال (داكن وفاتح)",
-      "شريط الصلاة وأي قائمة منسدلة من الشريط بتسكر لحالها بعد 15 ثانية بدون ضغط",
-      "بطاقة الإشعار بمحاذاة أعلى الشريط وبفراغ بسيط عنه، النص الطويل بينزل لسطر جديد وحجمها حسب الأسطر؛ بلا سطر فاضي تحت الذكر",
-      "الكبس المطوّل على الترس أو الأيقونة ما بيفعّل العنصر اللي بينفتح تحته"
+      "نافذة الإعدادات: خطوط أكبر بدرجة، تبويبات أطول، وعمود الصفوف بينتهي على نفس خط أسفل عمود الأقسام",
+      "أيقونة الصوت بالشريط العلوي بنفس حجم الباقي وبلون الحبر العادي (بلا أزرق)، ومعبّاة عند الكتم",
+      "قوائم النقل والحذف والإضافة (الشريط العلوي والوصول السريع) أكبر بنسبة 25%",
+      "فتح أي قائمة منسدلة (شريط الصلاة، الطقس، الشبكة، الأصوات، قائمة الأيقونة، الوصول السريع) بيسكّر الباقي"
     ]
   }
 }
