@@ -1,28 +1,32 @@
 {
-  "versionCode": 56,
-  "versionName": "V3.0.5",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.0.5-56.apk",
-  "sha256": "be6644213f4286075d6e1f925e9d22db49a19a0ff886c56d82d88b5fd4fe1703",
+  "versionCode": 57,
+  "versionName": "V3.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.1.0-57.apk",
+  "sha256": "7bc7231e636d53b18cca87fd901f3bd3fa99a4736f8b45b5d6cb30ba188f7e3f",
   "releaseNotes": {
     "en": [
-      "Prayer tray smaller than the top bar",
-      "Dark mode: solid dark panels, the wallpaper no longer shows through",
-      "Quick access: focus stays inside it, the arrow opens the second row, buttons centred; remove / add / move drops below the panel",
-      "Up from the dock goes to Settings; the weather button is plain",
-      "Smoother 650 ms switch; section reset right under the last row",
-      "Weather days: fast to move through, one colour for every day",
-      "Dhikr and adhan cards: their motion is back and they leave the moment the bar ends",
-      "Clock in 0-9 digits"
+      "Quick access: 'Add button' opens a Settings page with a switch per button; long-press menu is two fixed icons (move, red trash)",
+      "Settings About: bigger name, email, QR and text; update status right under the buttons; date under the build number",
+      "Switch roll slower and smoother (800 ms)",
+      "Home button now fully closes the prayer strip",
+      "Notice card enter mirrors its exit",
+      "All dropdown menus follow the top bar; add list aligned and centred; menus follow light mode",
+      "Top bar raised; weather has a frame only when focused (focus fixed)",
+      "Dark mode surfaces are neutral, no blue tint",
+      "Dock reflections follow tile tilt and size",
+      "Sound button mutes system sounds only (media untouched): filled when muted"
     ],
     "ar": [
-      "شريط الصلاة أصغر من الشريط العلوي",
-      "الوضع المظلم: اللوحات داكنة معتمة، الخلفية ما بتبيّن من وراها",
-      "الوصول السريع: الفوكس ما بيطلع منه، السهم بيفتح الصف التاني، الأزرار بالنص؛ قائمة حذف/إضافة/نقل بتنزل تحت اللوحة",
-      "فوق من الدوك بيروح للإعدادات؛ زر الطقس صار نضيف",
-      "مفتاح السلايد أنعم (650ms)؛ «إرجاع القسم» تحت آخر صف",
-      "أيام الطقس: التنقل سريع، ولون واحد لكل الأيام",
-      "بطاقة الذكر والأذان: رجعت حركتها، وبتختفي لحظة ما يخلص الشريط",
-      "الساعة بأرقام 0-9"
+      "الوصول السريع: «إضافة زر» بيفتح صفحة بالإعدادات فيها مفتاح لكل زر؛ قائمة الكبسة المطوّلة أيقونتين ثابتتين (نقل، سلة حمرا)",
+      "«حول»: الاسم والإيميل والـ QR والنص أكبر؛ حالة التحديث تحت الأزرار؛ التاريخ تحت رقم البناء",
+      "دحرجة مفتاح السلايد أبطأ وأنعم (800ms)",
+      "زر Home بيسكّر شريط الصلاة كامل",
+      "ظهور بطاقة الإشعارات معكوس اختفائها",
+      "كل القوائم المنسدلة بتتبع الشريط العلوي؛ قائمة «إضافة» مرتبة وموسّطة؛ القوائم بتتبع الوضع الفاتح",
+      "الشريط العلوي أعلى؛ الطقس بإطار بس عند الفوكس (وانصلح الفوكس)",
+      "أسطح الوضع الداكن محايدة بدون صبغة زرقاء",
+      "انعكاس الدوك بيتبع ميلان وحجم البلاطة",
+      "زر الصوت بيكتم أصوات النظام بس (الوسائط ما بتتأثر): مصمت لما يكون مكتوم"
     ]
   }
 }
