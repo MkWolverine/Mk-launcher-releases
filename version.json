@@ -1,22 +1,26 @@
 {
-  "versionCode": 54,
-  "versionName": "MK Launcher v3.0.3",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.0.3-54.apk",
-  "sha256": "0774dc7d4310ec748f3accf1badf3c58f55eaf943ccde6691628346ae240469b",
+  "versionCode": 55,
+  "versionName": "V3.0.4",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.0.4-55.apk",
+  "sha256": "209bb33a52c9fa460aaa570cf066f82928571b24df723e91956fd0f1e2737c04",
   "releaseNotes": {
     "en": [
-      "Clear writing everywhere: white on every black focus, readable top bar in dark and light, no fixed halos around icons",
-      "Top bar: centred icons, bigger clock, smooth remote navigation, Wi-Fi dot shows the VPN state",
-      "Quick access: new focus look, arrow for more buttons, outline icons, add/remove buttons, volume tile mutes the launcher's sounds",
-      "Settings: centred, wider sub-list aligned with the main list, About as one card, rolling switches, smaller PIN card",
-      "Dock: app names above the tiles, smoother corners, more spacing, MK Cinema logo, new shutdown warning"
+      "Dock: names never cut, reflections follow the tiles",
+      "Weather: opens and closes at once without a flicker, a day's details inside the card, outline icons, 9 whole days",
+      "Top bar a little smaller; left icons: hold OK to remove, add or move them",
+      "Dhikr and verse in one new card; Ramadan as a line in the top bar's date",
+      "Quick access: smaller, hold OK for remove / add / move (moving never loses a button), always opens folded",
+      "Orbit menu shows the app's own tile; Home closes everything and goes back to the dock",
+      "About: name, version and build each on its own line"
     ],
     "ar": [
-      "الكتابة واضحة بكل مكان: أبيض فوق كل فوكس أسود، الشريط العلوي مقروء بالداكن والفاتح، وما في هالات ثابتة حوالين الأيقونات",
-      "الشريط العلوي: أيقونات بالنص، ساعة أكبر، تنقّل سلس بالريموت، ونقطة الواي فاي بتورجي حالة الـ VPN",
-      "الوصول السريع: فوكس جديد، سهم لباقي الأزرار، أيقونات خطية، إضافة وإزالة أزرار، وبلاطة الصوت بتكتم أصوات اللانشر",
-      "الإعدادات: بالنص، القائمة الفرعية أعرض وعلى خط القائمة الرئيسية، «حول» كبطاقة وحدة، مفاتيح بتتدحرج، ولوحة PIN أصغر",
-      "الدوك: أسماء التطبيقات فوق البلاطات، زوايا أنعم، مسافات أكبر، شعار MK Cinema، وتحذير إطفاء جديد"
+      "الدوك: الأسماء ما بتنقص، والانعكاس بيمشي مع البلاطات",
+      "الطقس: بيفتح وبيسكّر فوراً بلا رمشة، تفاصيل اليوم جوّا البطاقة، أيقونات خطية، و9 أيام كاملة",
+      "الشريط العلوي أصغر شوي؛ الأيقونات اليسرى: كبسة مطوّلة للحذف والإضافة والنقل",
+      "الذكر والآية ببطاقة وحدة جديدة؛ ورمضان سطر بتاريخ الشريط العلوي",
+      "الوصول السريع: أصغر، كبسة مطوّلة للحذف والإضافة والنقل (النقل ما بيضيّع ولا زر)، وبيفتح دايماً مطوي",
+      "القائمة المدارية بتعرض بلاطة التطبيق نفسها؛ وزر Home بيسكّر كل شي وبيرجع للدوك",
+      "«حول»: الاسم ورقم النسخة ورقم البناء كل واحد بسطر"
     ]
   }
 }
