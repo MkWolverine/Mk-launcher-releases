@@ -1,26 +1,28 @@
 {
-  "versionCode": 55,
-  "versionName": "V3.0.4",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.0.4-55.apk",
-  "sha256": "209bb33a52c9fa460aaa570cf066f82928571b24df723e91956fd0f1e2737c04",
+  "versionCode": 56,
+  "versionName": "V3.0.5",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.0.5-56.apk",
+  "sha256": "be6644213f4286075d6e1f925e9d22db49a19a0ff886c56d82d88b5fd4fe1703",
   "releaseNotes": {
     "en": [
-      "Dock: names never cut, reflections follow the tiles",
-      "Weather: opens and closes at once without a flicker, a day's details inside the card, outline icons, 9 whole days",
-      "Top bar a little smaller; left icons: hold OK to remove, add or move them",
-      "Dhikr and verse in one new card; Ramadan as a line in the top bar's date",
-      "Quick access: smaller, hold OK for remove / add / move (moving never loses a button), always opens folded",
-      "Orbit menu shows the app's own tile; Home closes everything and goes back to the dock",
-      "About: name, version and build each on its own line"
+      "Prayer tray smaller than the top bar",
+      "Dark mode: solid dark panels, the wallpaper no longer shows through",
+      "Quick access: focus stays inside it, the arrow opens the second row, buttons centred; remove / add / move drops below the panel",
+      "Up from the dock goes to Settings; the weather button is plain",
+      "Smoother 650 ms switch; section reset right under the last row",
+      "Weather days: fast to move through, one colour for every day",
+      "Dhikr and adhan cards: their motion is back and they leave the moment the bar ends",
+      "Clock in 0-9 digits"
     ],
     "ar": [
-      "الدوك: الأسماء ما بتنقص، والانعكاس بيمشي مع البلاطات",
-      "الطقس: بيفتح وبيسكّر فوراً بلا رمشة، تفاصيل اليوم جوّا البطاقة، أيقونات خطية، و9 أيام كاملة",
-      "الشريط العلوي أصغر شوي؛ الأيقونات اليسرى: كبسة مطوّلة للحذف والإضافة والنقل",
-      "الذكر والآية ببطاقة وحدة جديدة؛ ورمضان سطر بتاريخ الشريط العلوي",
-      "الوصول السريع: أصغر، كبسة مطوّلة للحذف والإضافة والنقل (النقل ما بيضيّع ولا زر)، وبيفتح دايماً مطوي",
-      "القائمة المدارية بتعرض بلاطة التطبيق نفسها؛ وزر Home بيسكّر كل شي وبيرجع للدوك",
-      "«حول»: الاسم ورقم النسخة ورقم البناء كل واحد بسطر"
+      "شريط الصلاة أصغر من الشريط العلوي",
+      "الوضع المظلم: اللوحات داكنة معتمة، الخلفية ما بتبيّن من وراها",
+      "الوصول السريع: الفوكس ما بيطلع منه، السهم بيفتح الصف التاني، الأزرار بالنص؛ قائمة حذف/إضافة/نقل بتنزل تحت اللوحة",
+      "فوق من الدوك بيروح للإعدادات؛ زر الطقس صار نضيف",
+      "مفتاح السلايد أنعم (650ms)؛ «إرجاع القسم» تحت آخر صف",
+      "أيام الطقس: التنقل سريع، ولون واحد لكل الأيام",
+      "بطاقة الذكر والأذان: رجعت حركتها، وبتختفي لحظة ما يخلص الشريط",
+      "الساعة بأرقام 0-9"
     ]
   }
 }
