@@ -1,32 +1,22 @@
 {
-  "versionCode": 57,
-  "versionName": "V3.1.0",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.1.0-57.apk",
-  "sha256": "7bc7231e636d53b18cca87fd901f3bd3fa99a4736f8b45b5d6cb30ba188f7e3f",
+  "versionCode": 58,
+  "versionName": "V3.1.1",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.1.1-58.apk",
+  "sha256": "ffe92aba9efcac8e76d397ad07c5fc7b6d9fa8185e0af1baeddca4dc9b417f67",
   "releaseNotes": {
     "en": [
-      "Quick access: 'Add button' opens a Settings page with a switch per button; long-press menu is two fixed icons (move, red trash)",
-      "Settings About: bigger name, email, QR and text; update status right under the buttons; date under the build number",
-      "Switch roll slower and smoother (800 ms)",
-      "Home button now fully closes the prayer strip",
-      "Notice card enter mirrors its exit",
-      "All dropdown menus follow the top bar; add list aligned and centred; menus follow light mode",
-      "Top bar raised; weather has a frame only when focused (focus fixed)",
-      "Dark mode surfaces are neutral, no blue tint",
-      "Dock reflections follow tile tilt and size",
-      "Sound button mutes system sounds only (media untouched): filled when muted"
+      "Edit menus (top bar and quick access) are icon-only (move, plus, trash) at half size; plus matches the move icon",
+      "Sound icon in the top bar is solid and high-contrast when muted (dark and light)",
+      "Prayer strip and any dropdown from the top bar close by themselves after 15 s without a key",
+      "Notice card aligns with the top bar's top, keeps a small gap, wraps long text and sizes to its lines; no empty line under a dhikr",
+      "Long press on the gear or an icon no longer triggers the item that opens under it"
     ],
     "ar": [
-      "الوصول السريع: «إضافة زر» بيفتح صفحة بالإعدادات فيها مفتاح لكل زر؛ قائمة الكبسة المطوّلة أيقونتين ثابتتين (نقل، سلة حمرا)",
-      "«حول»: الاسم والإيميل والـ QR والنص أكبر؛ حالة التحديث تحت الأزرار؛ التاريخ تحت رقم البناء",
-      "دحرجة مفتاح السلايد أبطأ وأنعم (800ms)",
-      "زر Home بيسكّر شريط الصلاة كامل",
-      "ظهور بطاقة الإشعارات معكوس اختفائها",
-      "كل القوائم المنسدلة بتتبع الشريط العلوي؛ قائمة «إضافة» مرتبة وموسّطة؛ القوائم بتتبع الوضع الفاتح",
-      "الشريط العلوي أعلى؛ الطقس بإطار بس عند الفوكس (وانصلح الفوكس)",
-      "أسطح الوضع الداكن محايدة بدون صبغة زرقاء",
-      "انعكاس الدوك بيتبع ميلان وحجم البلاطة",
-      "زر الصوت بيكتم أصوات النظام بس (الوسائط ما بتتأثر): مصمت لما يكون مكتوم"
+      "قوائم التعديل (الشريط العلوي والوصول السريع) رموز فقط (نقل، +، سلة) بنص الحجم؛ رمز + بنفس حجم وسماكة النقل",
+      "أيقونة الصوت بالشريط معبّاة ومتباينة لما يكون الكتم شغّال (داكن وفاتح)",
+      "شريط الصلاة وأي قائمة منسدلة من الشريط بتسكر لحالها بعد 15 ثانية بدون ضغط",
+      "بطاقة الإشعار بمحاذاة أعلى الشريط وبفراغ بسيط عنه، النص الطويل بينزل لسطر جديد وحجمها حسب الأسطر؛ بلا سطر فاضي تحت الذكر",
+      "الكبس المطوّل على الترس أو الأيقونة ما بيفعّل العنصر اللي بينفتح تحته"
     ]
   }
 }
