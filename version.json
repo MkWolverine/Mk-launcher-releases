@@ -1,22 +1,20 @@
 {
-  "versionCode": 60,
-  "versionName": "V3.1.3",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.1.3-60.apk",
-  "sha256": "aaad8b665c8a402191c72f29fcbeefefaa802866f25b939d9b2e453ed301f6ea",
+  "versionCode": 61,
+  "versionName": "V3.1.4",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.1.4-61.apk",
+  "sha256": "209cab17ae0c6c81351c3c999d4f1821f486f7bcbf6e278dd5e0081e0369657a",
   "releaseNotes": {
     "en": [
-      "Home: the dock sits the same distance from the bottom edge as the top bar from the top edge; the second row keeps that distance when you go down; both rows share one tile size and 20% tighter spacing; gap between the rows 8% smaller",
-      "Removed the city option: the city is fixed to Halmstad",
-      "Settings now close after 30 seconds of inactivity (was 20)",
-      "Cleanup: phone remote and photo upload, old glass effects and unused resources removed",
-      "Power long-press shows our own power-off card instead of the system dialog; the prayer time panel over Google Photos is on a dark capsule at the top right"
+      "Home: both app rows use one tile size, 20% tighter spacing, 25% smaller gap between rows; app names sit above the icons in both rows at one font size",
+      "Going down to the second row now lands it at the same distance from the bottom edge as the top bar from the top edge (fixed on the real TV)",
+      "Standby (Google Photos): the prayer time is plain white text with a shadow (no capsule), moved to the top right in line with the Cast label and the photo name",
+      "Previous: fixed city (Halmstad), settings close after 30 s, power long-press shows our own power-off card, cleanup of unused code"
     ],
     "ar": [
-      "الشاشة الرئيسية: الدوك بنفس بُعد الشريط العلوي عن الحافة بس من تحت، والصف الثاني بيضل بنفس البعد عند النزول، والسطرين بنفس حجم البلاطة وبتباعد أقل 20%، والفراغ بين الصفين أقل 8%",
-      "حذف خيار المدينة: المدينة ثابتة Halmstad",
-      "الإعدادات بتسكر بعد 30 ثانية بلا حركة (كانت 20)",
-      "تنظيف: انحذف ريموت الجوال ورفع الصور والزجاج القديم والموارد الميتة",
-      "كبسة الطاقة الطويلة بتعرض بطاقة الإطفاء تبعنا بدل نافذة النظام، ووقت الصلاة فوق Google Photos بكبسولة داكنة أعلى اليمين"
+      "الشاشة الرئيسية: صفّا التطبيقات بنفس حجم البلاطة وتباعد أقل 20% وفراغ بين الصفّين أقل 25%، وأسماء التطبيقات فوق الأيقونات بالصفّين بنفس الخط",
+      "النزول للصف الثاني بيوقفه بنفس بُعد الشريط العلوي عن الحافة (انصلح على التلفزيون الفعلي)",
+      "وضع الاستعداد (صور غوغل): وقت الصلاة نص أبيض بظل بلا كبسولة، منقول لأعلى اليمين بمحاذاة «التلفزيون» واسم الصورة",
+      "من قبل: المدينة ثابتة Halmstad، الإعدادات بتسكر بعد 30 ثانية، كبسة الطاقة الطويلة بتعرض بطاقة الإطفاء تبعنا، وتنظيف كود ميت"
     ]
   }
 }
