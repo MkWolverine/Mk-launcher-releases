@@ -1,20 +1,16 @@
 {
-  "versionCode": 61,
-  "versionName": "V3.1.4",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.1.4-61.apk",
-  "sha256": "209cab17ae0c6c81351c3c999d4f1821f486f7bcbf6e278dd5e0081e0369657a",
+  "versionCode": 62,
+  "versionName": "V3.1.5",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.1.5-62.apk",
+  "sha256": "a9f980e6f24b7fbdff80825da43c110d2f7cfce7a8747716720dccaa9dd2fd5f",
   "releaseNotes": {
     "en": [
-      "Home: both app rows use one tile size, 20% tighter spacing, 25% smaller gap between rows; app names sit above the icons in both rows at one font size",
-      "Going down to the second row now lands it at the same distance from the bottom edge as the top bar from the top edge (fixed on the real TV)",
-      "Standby (Google Photos): the prayer time is plain white text with a shadow (no capsule), moved to the top right in line with the Cast label and the photo name",
-      "Previous: fixed city (Halmstad), settings close after 30 s, power long-press shows our own power-off card, cleanup of unused code"
+      "App names: StreamTv, Browser, Music, Google Play and MK Cinema replace the long names",
+      "Going down from the dock to the second row now glides with the same easing as the bars instead of jumping up"
     ],
     "ar": [
-      "الشاشة الرئيسية: صفّا التطبيقات بنفس حجم البلاطة وتباعد أقل 20% وفراغ بين الصفّين أقل 25%، وأسماء التطبيقات فوق الأيقونات بالصفّين بنفس الخط",
-      "النزول للصف الثاني بيوقفه بنفس بُعد الشريط العلوي عن الحافة (انصلح على التلفزيون الفعلي)",
-      "وضع الاستعداد (صور غوغل): وقت الصلاة نص أبيض بظل بلا كبسولة، منقول لأعلى اليمين بمحاذاة «التلفزيون» واسم الصورة",
-      "من قبل: المدينة ثابتة Halmstad، الإعدادات بتسكر بعد 30 ثانية، كبسة الطاقة الطويلة بتعرض بطاقة الإطفاء تبعنا، وتنظيف كود ميت"
+      "أسماء التطبيقات: StreamTv وBrowser وMusic وGoogle Play وMK Cinema بدل الأسماء الطويلة",
+      "النزول من الدوك للصف الثاني صار بحركة ناعمة بنفس منحنى الشريط بدل ما يقفز لفوق"
     ]
   }
 }
