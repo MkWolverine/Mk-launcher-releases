@@ -1,16 +1,18 @@
 {
-  "versionCode": 62,
-  "versionName": "V3.1.5",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.1.5-62.apk",
-  "sha256": "a9f980e6f24b7fbdff80825da43c110d2f7cfce7a8747716720dccaa9dd2fd5f",
+  "versionCode": 63,
+  "versionName": "V3.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.2.0-63.apk",
+  "sha256": "e6da51681bcbfae0c8faff8fddd04579d8c79a1fa851bb39f6b90a08a8c8ced3",
   "releaseNotes": {
     "en": [
-      "App names: StreamTv, Browser, Music, Google Play and MK Cinema replace the long names",
-      "Going down from the dock to the second row now glides with the same easing as the bars instead of jumping up"
+      "Auto power-off: with the long-view switch on, the 30-second countdown card comes after 2 hours without a key while something is watched and after 1 hour when nothing is, before the system's own warning",
+      "Screensaver: the next-prayer line sits 6dp higher and comes back by itself if it disappears",
+      "App names: StreamTv, Browser, Music, Google Play and MK Cinema; the rows under the dock glide in and out with one timing and curve, and the highlight no longer runs ahead of the scroll"
     ],
     "ar": [
-      "أسماء التطبيقات: StreamTv وBrowser وMusic وGoogle Play وMK Cinema بدل الأسماء الطويلة",
-      "النزول من الدوك للصف الثاني صار بحركة ناعمة بنفس منحنى الشريط بدل ما يقفز لفوق"
+      "الإطفاء التلقائي: ببلاطة العرض الطويل شغّالة، بطاقة العد التنازلي (30 ثانية) بتطلع بعد ساعتين بلا أي زر مع محتوى شغّال وبعد ساعة بلا محتوى، قبل تحذير النظام",
+      "وضع الاستعداد: سطر الصلاة القادمة أعلى بـ 6dp وبيرجع لحاله إذا اختفى",
+      "أسماء التطبيقات: StreamTv وBrowser وMusic وGoogle Play وMK Cinema؛ وصفوف تحت الدوك بتنزلق بنفس الزمن والمنحنى، والهايلايت ما عاد يسبق التمرير"
     ]
   }
 }
