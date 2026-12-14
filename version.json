@@ -1,14 +1,14 @@
 {
-  "versionCode": 64,
-  "versionName": "V3.2.1",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.2.1-64.apk",
-  "sha256": "57c84246ab00c7cbc2b0413a08da6164f3f1800b324ea153cc0a919c706b1ffa",
+  "versionCode": 65,
+  "versionName": "MK Launcher v3.2.2",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.2.2-65.apk",
+  "sha256": "210056648f7e58995693882d32b677fb626e2a5b7317d9ead046355e21b88f6f",
   "releaseNotes": {
     "en": [
-      "Auto power-off: the 30-second countdown card now comes after 20 minutes without a key when nothing is watched, and after 2 hours while something is watched; the quick tile is now 'Off after 20 minutes or 2 hours'"
+      "Settings cleanup; Performance mode and Power saving as quick-access tiles; background rotates every minute; welcome after two hours; Private Screen; TizenTube shows as YouTube; apps bar with the ^ arrow"
     ],
     "ar": [
-      "الإطفاء التلقائي: بطاقة العد التنازلي (30 ثانية) بتطلع بعد 20 دقيقة بلا أي زر إذا ما في محتوى، وبعد ساعتين مع محتوى شغّال؛ وبلاطة الوصول السريع صارت «إطفاء بعد 20 دقيقة أو ساعتين»"
+      "تنظيف الإعدادات؛ وضع الأداء وتوفير الطاقة بلاطات بالوصول السريع؛ تدوير الخلفية كل دقيقة؛ ترحيب بعد ساعتين؛ شاشة خاصة؛ TizenTube بيظهر YouTube؛ شريط التطبيقات وسهم ^"
     ]
   }
 }
