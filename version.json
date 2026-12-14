@@ -1,14 +1,14 @@
 {
-  "versionCode": 66,
-  "versionName": "V3.2.3",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.2.3-66.apk",
-  "sha256": "51edd392babd75ac33c77e4f6747fd28fd531d492e7e28f710ec626d84f0f2cc",
+  "versionCode": 67,
+  "versionName": "V3.2.4",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.2.4-67.apk",
+  "sha256": "05ea91b6d349a12c85b49468307401d164ba4153e7fe287f7dfd2484b006339f",
   "releaseNotes": {
     "en": [
-      "Cleaner screen edges (edge shading removed); standalone ^ arrow; apps bar hides after 10 s; Home from any menu returns to a clean home; mirror-screen feature removed (native Cast/AirPlay); wallpaper always rotates every minute; apps are closed automatically after you leave them"
+      "Dock icons no longer dim when one is focused; auto-off: 10 min idle on Home or Google Photos screensaver (then 30 s countdown), 20 min in other apps, 2 h while media plays; wallpaper rotation every minute fixed; new Standby mode (Google photos) switch; ^ arrow colour follows light/dark theme"
     ],
     "ar": [
-      "حواف شاشة نظيفة بلا تعتيم؛ سهم ^ مستقل؛ شريط التطبيقات بيختفي بعد 10 ثواني؛ Home من أي قائمة بيرجّع للهوم النظيف؛ حذف «شاشة معكوسة» (البث عبر Cast/AirPlay الأصلي)؛ الخلفية بتتدوّر كل دقيقة دايماً؛ التطبيق بيتسكّر لحاله بعد الخروج منه"
+      "أيقونات الدوك ما بتبهت لما تركّز على وحدة؛ الإطفاء التلقائي: 10 دقايق خمول على الهوم أو شاشة صور غوغل (وبعدها عدّ 30 ثانية)، 20 دقيقة بالتطبيقات التانية، ساعتين مع تشغيل الوسائط؛ إصلاح تدوير الخلفية كل دقيقة؛ مفتاح جديد «وضع الاستعداد (صور غوغل)»؛ لون سهم ^ حسب الوضع الفاتح/الغامق"
     ]
   }
 }
