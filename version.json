@@ -1,14 +1,14 @@
 {
-  "versionCode": 65,
-  "versionName": "MK Launcher v3.2.2",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.2.2-65.apk",
-  "sha256": "210056648f7e58995693882d32b677fb626e2a5b7317d9ead046355e21b88f6f",
+  "versionCode": 66,
+  "versionName": "V3.2.3",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.2.3-66.apk",
+  "sha256": "51edd392babd75ac33c77e4f6747fd28fd531d492e7e28f710ec626d84f0f2cc",
   "releaseNotes": {
     "en": [
-      "Settings cleanup; Performance mode and Power saving as quick-access tiles; background rotates every minute; welcome after two hours; Private Screen; TizenTube shows as YouTube; apps bar with the ^ arrow"
+      "Cleaner screen edges (edge shading removed); standalone ^ arrow; apps bar hides after 10 s; Home from any menu returns to a clean home; mirror-screen feature removed (native Cast/AirPlay); wallpaper always rotates every minute; apps are closed automatically after you leave them"
     ],
     "ar": [
-      "تنظيف الإعدادات؛ وضع الأداء وتوفير الطاقة بلاطات بالوصول السريع؛ تدوير الخلفية كل دقيقة؛ ترحيب بعد ساعتين؛ شاشة خاصة؛ TizenTube بيظهر YouTube؛ شريط التطبيقات وسهم ^"
+      "حواف شاشة نظيفة بلا تعتيم؛ سهم ^ مستقل؛ شريط التطبيقات بيختفي بعد 10 ثواني؛ Home من أي قائمة بيرجّع للهوم النظيف؛ حذف «شاشة معكوسة» (البث عبر Cast/AirPlay الأصلي)؛ الخلفية بتتدوّر كل دقيقة دايماً؛ التطبيق بيتسكّر لحاله بعد الخروج منه"
     ]
   }
 }
