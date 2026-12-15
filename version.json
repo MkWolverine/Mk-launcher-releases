@@ -1,14 +1,14 @@
 {
-  "versionCode": 67,
-  "versionName": "V3.2.4",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.2.4-67.apk",
-  "sha256": "05ea91b6d349a12c85b49468307401d164ba4153e7fe287f7dfd2484b006339f",
+  "versionCode": 68,
+  "versionName": "V3.2.5",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.2.5-68.apk",
+  "sha256": "db7980c00e850263c9c066595eac3eda86543b48c862334a16dfa6c13f8163d5",
   "releaseNotes": {
     "en": [
-      "Dock icons no longer dim when one is focused; auto-off: 10 min idle on Home or Google Photos screensaver (then 30 s countdown), 20 min in other apps, 2 h while media plays; wallpaper rotation every minute fixed; new Standby mode (Google photos) switch; ^ arrow colour follows light/dark theme"
+      "Wallpaper rotation fixed at the root: shuffle cycle over a retained library of Bing 4K pictures, hard 60 s timer that never stops; Google Photos standby switch moved to Quick Access; ^ arrow colours inverted; new hidden liquid-glass lab (off by default)"
     ],
     "ar": [
-      "أيقونات الدوك ما بتبهت لما تركّز على وحدة؛ الإطفاء التلقائي: 10 دقايق خمول على الهوم أو شاشة صور غوغل (وبعدها عدّ 30 ثانية)، 20 دقيقة بالتطبيقات التانية، ساعتين مع تشغيل الوسائط؛ إصلاح تدوير الخلفية كل دقيقة؛ مفتاح جديد «وضع الاستعداد (صور غوغل)»؛ لون سهم ^ حسب الوضع الفاتح/الغامق"
+      "إصلاح جذري لتدوير الخلفية: دورة عشوائية على مكتبة صور Bing 4K محفوظة ومؤقّت صلب كل 60 ثانية ما بيوقف؛ مفتاح «صور غوغل» انتقل للوصول السريع؛ عكس ألوان سهم ^؛ معمل زجاج سائل مخفي (مطفأ افتراضياً)"
     ]
   }
 }
