@@ -1,14 +1,14 @@
 {
-  "versionCode": 68,
-  "versionName": "V3.2.5",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.2.5-68.apk",
-  "sha256": "db7980c00e850263c9c066595eac3eda86543b48c862334a16dfa6c13f8163d5",
+  "versionCode": 69,
+  "versionName": "V3.3.0",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.3.0-69.apk",
+  "sha256": "d48a40b5128ddd992189967a0015bc9804e0140494315e92909ce54162ac7249",
   "releaseNotes": {
     "en": [
-      "Wallpaper rotation fixed at the root: shuffle cycle over a retained library of Bing 4K pictures, hard 60 s timer that never stops; Google Photos standby switch moved to Quick Access; ^ arrow colours inverted; new hidden liquid-glass lab (off by default)"
+      "New liquid-glass shader (off by default), polished top bar capsule with weather/prayer divider and larger prayer font, wallpaper rotation rebuilt (20 images, 120 s, Wallhaven, 90-day cooldown), idle GPU leak closed"
     ],
     "ar": [
-      "إصلاح جذري لتدوير الخلفية: دورة عشوائية على مكتبة صور Bing 4K محفوظة ومؤقّت صلب كل 60 ثانية ما بيوقف؛ مفتاح «صور غوغل» انتقل للوصول السريع؛ عكس ألوان سهم ^؛ معمل زجاج سائل مخفي (مطفأ افتراضياً)"
+      "شيدر زجاج سائل جديد (مطفأ افتراضياً)، كبسولة الشريط العلوي بفاصل بين الطقس والصلاة وخط صلاة أكبر، إعادة بناء تدوير الخلفيات (20 صورة، 120 ثانية، Wallhaven، تبريد 90 يوماً)، إغلاق تسريب GPU بالسكون"
     ]
   }
 }
