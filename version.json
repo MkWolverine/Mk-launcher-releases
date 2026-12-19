@@ -1,14 +1,15 @@
 {
-  "versionCode": 69,
-  "versionName": "V3.3.0",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.3.0-69.apk",
-  "sha256": "d48a40b5128ddd992189967a0015bc9804e0140494315e92909ce54162ac7249",
+  "versionCode": 70,
+  "versionName": "V3.3.1",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.3.1-70.apk",
+  "sha256": "3307fd91c073b71f78e63768946aa9d908755519f8c6f0d056f03a2b42429f75",
+  "size": 794376,
   "releaseNotes": {
     "en": [
-      "New liquid-glass shader (off by default), polished top bar capsule with weather/prayer divider and larger prayer font, wallpaper rotation rebuilt (20 images, 120 s, Wallhaven, 90-day cooldown), idle GPU leak closed"
+      "Liquid glass on by default (Android 13+), frosted style; crash fix when the wallpaper changes; prayer/azan cards follow the theme with the time bar inside the card; larger date and prayer fonts; deep black bottom arrow and sharper, evenly sized quick-access icons and text in light mode; smoother quick panel and lower memory use"
     ],
     "ar": [
-      "شيدر زجاج سائل جديد (مطفأ افتراضياً)، كبسولة الشريط العلوي بفاصل بين الطقس والصلاة وخط صلاة أكبر، إعادة بناء تدوير الخلفيات (20 صورة، 120 ثانية، Wallhaven، تبريد 90 يوماً)، إغلاق تسريب GPU بالسكون"
+      "الزجاج السائل مفعّل افتراضياً (أندرويد 13+) بنمط مغشّى؛ إصلاح انهيار عند تبديل الخلفية؛ بطاقات الصلاة والأذان بتتبع الثيم وشريط الوقت جوّا البطاقة؛ خط التاريخ والصلاة أكبر؛ سهم سفلي أسود عميق وأيقونات ونصوص وصول سريع موحّدة وأوضح بالفاتح؛ لوحة وصول سريع أنعم وذاكرة أقل"
     ]
   }
 }
