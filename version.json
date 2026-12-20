@@ -1,15 +1,15 @@
 {
-  "versionCode": 70,
-  "versionName": "V3.3.1",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.3.1-70.apk",
-  "sha256": "3307fd91c073b71f78e63768946aa9d908755519f8c6f0d056f03a2b42429f75",
-  "size": 794376,
+  "versionCode": 71,
+  "versionName": "V3.3.2",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.3.2-71.apk",
+  "sha256": "a8d0fa6ef34dfc93c72670c1ec7f40a83fcafc3001d6c234ce24a9e73cde47fb",
+  "size": 796176,
   "releaseNotes": {
     "en": [
-      "Liquid glass on by default (Android 13+), frosted style; crash fix when the wallpaper changes; prayer/azan cards follow the theme with the time bar inside the card; larger date and prayer fonts; deep black bottom arrow and sharper, evenly sized quick-access icons and text in light mode; smoother quick panel and lower memory use"
+      "On/Off status under every stateful quick-access button (including Game mode); much smoother weather cards; automatic light/dark theme by time (light 07:00-16:00, dark 16:00-07:00); auto switch-off and dimming now follow the Power saving switch; Settings button reversed: press = launcher settings, hold = TV settings"
     ],
     "ar": [
-      "الزجاج السائل مفعّل افتراضياً (أندرويد 13+) بنمط مغشّى؛ إصلاح انهيار عند تبديل الخلفية؛ بطاقات الصلاة والأذان بتتبع الثيم وشريط الوقت جوّا البطاقة؛ خط التاريخ والصلاة أكبر؛ سهم سفلي أسود عميق وأيقونات ونصوص وصول سريع موحّدة وأوضح بالفاتح؛ لوحة وصول سريع أنعم وذاكرة أقل"
+      "حالة مفعّل/متوقف تحت كل زر بالوصول السريع (منها وضع الألعاب)؛ بطاقتا الطقس أسلس بكتير؛ ثيم فاتح/غامق تلقائي حسب الوقت (فاتح 07:00-16:00 وغامق 16:00-07:00)؛ الإطفاء التلقائي وخفت السطوع صارو مرتبطين بمفتاح توفير الطاقة؛ زر الإعدادات انعكس: ضغطة = إعدادات المشغّل، مطوّلة = إعدادات التلفزيون"
     ]
   }
 }
