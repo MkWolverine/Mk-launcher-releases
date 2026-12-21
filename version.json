@@ -1,17 +1,15 @@
 {
-  "versionCode": 75,
-  "versionName": "V3.4.0",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.4.0-75.apk",
-  "sha256": "c9d773b81cf8efbb14afd190b17b1c4dcb5139fca32485f5bb9cbd2545f982f2",
-  "size": 798476,
+  "versionCode": 76,
+  "versionName": "V3.4.1",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.4.1-76.apk",
+  "sha256": "a074822739532b6dcaf563ec10788c46910f7cced22ecf49a2304275c82bb388",
+  "size": 796504,
   "releaseNotes": {
     "en": [
-      "Dock: \"Add another app\" now works after any card, including the last dock card and the second row; the new app shows up and gets focus right away.",
-      "Dock focus ring follows the card every frame (no flash when going up from the second row)."
+      "Removed \"Add to dock\" and \"Add another app\" from the tile menu (dock cards and second row). Move, remove from home, lock and daily limit are unchanged."
     ],
     "ar": [
-      "الدوك: «إضافة تطبيق آخر» صارت تشتغل بعد أي بطاقة، حتى آخر بطاقة بالدوك والصف الثاني، والتطبيق المضاف بيظهر وبياخد الفوكس مباشرة.",
-      "حلقة فوكس الدوك بتتبع البطاقة كل إطار (بلا ومضة عند الصعود من الصف الثاني)."
+      "حذف خياري «إضافة إلى الشريط» و«إضافة تطبيق آخر» من قائمة البطاقة (بطاقات الدوك والصف الثاني). بقيت «نقل» و«إزالة من الرئيسية» و«القفل» و«الحد الزمني» كما هي."
     ]
   }
 }
