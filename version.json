@@ -1,15 +1,15 @@
 {
-  "versionCode": 72,
-  "versionName": "V3.3.3",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.3.3-72.apk",
-  "sha256": "f75872fbb036353fd13e10757ab7ef47850ce88d3873fb958f2f67337d41d5be",
+  "versionCode": 73,
+  "versionName": "V3.3.4",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.3.4-73.apk",
+  "sha256": "e73f2a08f1ef0775905256414b51d412028530791adea0958daa31f7e696d321",
   "size": 797056,
   "releaseNotes": {
     "en": [
-      "Uniform neutral monochrome UI; the notice title and icon share one silver in both themes; arrow (^) focus bubble matches the top bar in dark mode; smoother weather cards (cached cards, no per-frame glass re-render); theme reset restores the automatic schedule (dark 16:00-07:00)"
+      "Version bump to V3.3.4 (build 73); same neutral monochrome UI and smoother weather cards as 72."
     ],
     "ar": [
-      "واجهة أحادية اللون محايدة؛ عنوان الإشعار وأيقونته بنفس الفضي بالوضعين؛ فقاعة فوكس السهم ^ بالغامق بلون البار العلوي؛ بطاقات طقس أسلس (كاش للبطاقات وبلا إعادة رسم الزجاج كل إطار)؛ إعادة ضبط الثيم بترجّع الجدول التلقائي (غامق 16:00-07:00)"
+      "رفع الإصدار إلى V3.3.4 (بناء 73)؛ نفس الواجهة الأحادية المحايدة وبطاقات الطقس الأسلس من 72."
     ]
   }
 }
