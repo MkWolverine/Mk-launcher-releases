@@ -1,15 +1,15 @@
 {
-  "versionCode": 73,
-  "versionName": "V3.3.4",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.3.4-73.apk",
-  "sha256": "e73f2a08f1ef0775905256414b51d412028530791adea0958daa31f7e696d321",
-  "size": 797056,
+  "versionCode": 74,
+  "versionName": "V3.3.5",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.3.5-74.apk",
+  "sha256": "9d206d4ba98ec0c598f3f0b10dcad2738898a6270c7de0eb4a726ca50cb7d0c0",
+  "size": 797404,
   "releaseNotes": {
     "en": [
-      "Version bump to V3.3.4 (build 73); same neutral monochrome UI and smoother weather cards as 72."
+      "Up-arrow: dark focus bubble now matches the glossy black top-bar glass; the arrow shows its glass right after a cold start."
     ],
     "ar": [
-      "رفع الإصدار إلى V3.3.4 (بناء 73)؛ نفس الواجهة الأحادية المحايدة وبطاقات الطقس الأسلس من 72."
+      "سهم ^: فقاعة الفوكس بالوضع الغامق صارت بزجاج أسود لامع متل البار العلوي، والسهم بيظهر بالزجاج مباشرةً بعد الإقلاع البارد."
     ]
   }
 }
