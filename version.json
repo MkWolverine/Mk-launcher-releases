@@ -1,21 +1,21 @@
 {
-  "versionCode": 77,
-  "versionName": "V3.4.2",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.4.2-77.apk",
-  "sha256": "e387f48bb595286c326ee044ed358b868892c68f89e2ee7b09504a0bd28812ca",
-  "size": 797404,
+  "versionCode": 78,
+  "versionName": "V3.4.3",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.4.3-78.apk",
+  "sha256": "a90718646296c0f40619e06b7a97f48302bbf1009327bd7c944da66ea84c1daf",
+  "size": 803040,
   "releaseNotes": {
     "en": [
-      "Notices now close by hand only with two quick Back presses; a single key press no longer closes them.",
-      "Notice title and icon are now blue.",
-      "With power saving off, the launcher never dims or turns the TV off automatically.",
-      "The launcher disables the system auto-off timers."
+      "New wallpaper system: a picture that has been shown is not shown again.",
+      "Four picture sources: Bing, Spotlight, Wallhaven and Wikimedia.",
+      "The wallpaper stock is topped up every hour, also while other apps are open.",
+      "With no new picture, the current wallpaper stays on screen."
     ],
     "ar": [
-      "الإشعار بينسكّر يدوياً بس بكبستين رجوع سريعتين؛ الكبسة الوحدة ما عادت تسكّره.",
-      "عنوان الإشعار وأيقونته صاروا أزرق.",
-      "لما يكون توفير الطاقة مطفّى، اللانشر ما بيخفّت الشاشة ولا بيطفّي التلفزيون تلقائياً أبداً.",
-      "اللانشر بيعطّل مؤقتات الإطفاء التلقائي تبع النظام."
+      "نظام خلفيات جديد: الصورة اللي انعرضت ما بترجع تنعرض.",
+      "أربع مصادر للصور: Bing وSpotlight وWallhaven وWikimedia.",
+      "مخزون الخلفيات بيتعبّى كل ساعة، حتى وأنت بتطبيق تاني.",
+      "إذا ما في صورة جديدة، الخلفية الحالية بتضل ثابتة."
     ]
   }
 }
