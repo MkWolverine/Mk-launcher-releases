@@ -1,21 +1,19 @@
 {
-  "versionCode": 78,
-  "versionName": "V3.4.3",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.4.3-78.apk",
-  "sha256": "a90718646296c0f40619e06b7a97f48302bbf1009327bd7c944da66ea84c1daf",
-  "size": 803040,
+  "versionCode": 79,
+  "versionName": "V3.4.4",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.4.4-79.apk",
+  "sha256": "9ffe2f286ce264d01daea1dc4246ce622f87b29108fe76692fa43c048efd947c",
+  "size": 792296,
   "releaseNotes": {
     "en": [
-      "New wallpaper system: a picture that has been shown is not shown again.",
-      "Four picture sources: Bing, Spotlight, Wallhaven and Wikimedia.",
-      "The wallpaper stock is topped up every hour, also while other apps are open.",
-      "With no new picture, the current wallpaper stays on screen."
+      "Wallpapers now come from the home wallpaper server.",
+      "Both bars share one instant glass focus, with no frames and no glints.",
+      "Fixed system sound stability at boot."
     ],
     "ar": [
-      "نظام خلفيات جديد: الصورة اللي انعرضت ما بترجع تنعرض.",
-      "أربع مصادر للصور: Bing وSpotlight وWallhaven وWikimedia.",
-      "مخزون الخلفيات بيتعبّى كل ساعة، حتى وأنت بتطبيق تاني.",
-      "إذا ما في صورة جديدة، الخلفية الحالية بتضل ثابتة."
+      "الخلفيات صارت تيجي من سيرفر البيت.",
+      "فوكس زجاجي فوري موحّد للشريطين، بلا إطارات ولا لمعات.",
+      "إصلاح استقرار صوت النظام عند الإقلاع."
     ]
   }
 }
