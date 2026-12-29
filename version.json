@@ -1,21 +1,17 @@
 {
-  "versionCode": 80,
-  "versionName": "V3.4.5",
-  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.4.5-80.apk",
-  "sha256": "68b0b81848b461ca34a2b1a9529f8b5929414508268072052fafed74f5fffa3a",
-  "size": 808008,
+  "versionCode": 81,
+  "versionName": "V3.5.0",
+  "apkUrl": "https://raw.githubusercontent.com/MkWolverine/Mk-launcher-releases/main/MK-Launcher-3.5.0-81.apk",
+  "sha256": "a5a4a92dd5c1f80e81f613af8fdbfa4fa655524c5c4067d9238353373b29de64",
+  "size": 810136,
   "releaseNotes": {
     "en": [
-      "New notification center with an archive.",
-      "Notices from the home server, with stacked cards.",
-      "The long-view switch now affects only the two-hour timer, and the 20-minute idle shutoff is fixed.",
-      "A brief notice appears when the VPN disconnects."
+      "New puffy glass look for app tiles.",
+      "Internal tweaks to Quick Access opening and the app list in Settings."
     ],
     "ar": [
-      "مركز إشعارات جديد مع أرشيف.",
-      "إشعارات من سيرفر البيت مع تكديس البطاقات.",
-      "مفتاح العرض الطويل صار لمؤقّت الساعتين بس، وإصلاح إطفاء الخمول بعد 20 دقيقة.",
-      "إشعار عابر عند انقطاع الـ VPN."
+      "بلاطات التطبيقات بشكل زجاجي منتفخ جديد.",
+      "تحسينات داخلية بفتح الوصول السريع وقائمة التطبيقات بالإعدادات."
     ]
   }
 }
